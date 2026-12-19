@@ -23,7 +23,7 @@ const LoginFormLayout = ({
           <AlertMessage
             className="alert-info"
             alertType={AlertType.INFO}
-            message="All identities created with this form are created using Ory. You can view Ory's privacy policy located here: <a href='https://www.ory.sh/legal/privacy'>https://www.ory.sh/legal/privacy</a>"
+            message="All identities created with this form are created using Ory. You can view Ory's privacy policy located here: <a href='https://www.ory.com/legal/privacy'>https://www.ory.com/legal/privacy</a>"
             allowHtml={true}
           />
         </div>
